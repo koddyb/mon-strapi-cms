@@ -1,0 +1,5347 @@
+[
+    {
+        "id": "contacter-formulaire",
+        "cat": "contact",
+        "title": "Coordonnées et formulaire",
+        "tags": [
+            "formulaire",
+            "coordonnées"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": true,
+        "tone": "light"
+    },
+    {
+        "id": "contacter-centre",
+        "cat": "contact",
+        "title": "Formulaire centré",
+        "tags": [
+            "formulaire",
+            "centré"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": true,
+        "tone": "light"
+    },
+    {
+        "id": "contenu-mentions",
+        "cat": "content",
+        "title": "Mentions légales (modèle)",
+        "tags": [
+            "légal",
+            "texte"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "contenu-confidentialite",
+        "cat": "content",
+        "title": "Politique de confidentialité (modèle)",
+        "tags": [
+            "légal",
+            "RGPD",
+            "texte"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "contenu-colonnes",
+        "cat": "content",
+        "title": "Titre et texte en deux colonnes",
+        "tags": [
+            "texte",
+            "colonnes"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "contenu-image",
+        "cat": "content",
+        "title": "Image pleine largeur et légende",
+        "tags": [
+            "image",
+            "légende"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "journal-trois",
+        "cat": "blog",
+        "title": "Trois derniers articles",
+        "tags": [
+            "articles",
+            "cartes"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "faq-pleine-largeur",
+        "cat": "faq",
+        "title": "Titre à gauche et questions dessous",
+        "tags": [
+            "accordéon"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "faq-deux-colonnes",
+        "cat": "faq",
+        "title": "Deux colonnes de questions",
+        "tags": [
+            "accordéon",
+            "colonnes"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "faq-texte-seul",
+        "cat": "faq",
+        "title": "Questions et réponses toutes visibles",
+        "tags": [
+            "sans accordéon",
+            "liste"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "faq-gris-colonnes",
+        "cat": "faq",
+        "title": "Titre à gauche, questions à droite, fond gris",
+        "tags": [
+            "accordéon",
+            "colonnes"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "coordonnees-formulaire",
+        "cat": "contact",
+        "title": "Formulaire seul",
+        "tags": [
+            "formulaire"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": true,
+        "tone": "light"
+    },
+    {
+        "id": "coordonnees-horaires",
+        "cat": "contact",
+        "title": "Horaires d’ouverture et adresse",
+        "tags": [
+            "horaires",
+            "adresse",
+            "commerce"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "texte-centre",
+        "cat": "content",
+        "title": "Texte centré",
+        "tags": [
+            "texte",
+            "centré"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "reponses-liste",
+        "cat": "faq",
+        "title": "Questions et réponses en liste à filets",
+        "tags": [
+            "sans accordéon",
+            "liste",
+            "référencement"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "echange-formulaire-carte",
+        "cat": "contact",
+        "title": "Coordonnées et formulaire en carte",
+        "tags": [
+            "formulaire",
+            "coordonnées"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": true,
+        "tone": "light"
+    },
+    {
+        "id": "echange-canaux",
+        "cat": "contact",
+        "title": "Trois façons de nous joindre",
+        "tags": [
+            "cartes",
+            "téléphone",
+            "rendez-vous"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "redaction-deux-colonnes",
+        "cat": "content",
+        "title": "Introduction et texte sur deux colonnes",
+        "tags": [
+            "texte",
+            "colonnes"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "redaction-encadres",
+        "cat": "content",
+        "title": "Texte avec encadrés « Bon à savoir » et « Important »",
+        "tags": [
+            "texte",
+            "encadrés",
+            "conseils"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "journal-dynamique",
+        "cat": "blog",
+        "title": "Grille automatique des derniers articles",
+        "tags": [
+            "dynamique",
+            "articles",
+            "blog",
+            "cartes"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "journal-dynamique-tous",
+        "cat": "blog",
+        "title": "Tous les articles, filtres par catégorie et bouton « Voir plus »",
+        "tags": [
+            "dynamique",
+            "articles",
+            "blog",
+            "filtres"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "journal-dynamique-epure",
+        "cat": "blog",
+        "title": "Derniers articles, présentation épurée et bouton",
+        "tags": [
+            "dynamique",
+            "articles",
+            "blog",
+            "épuré"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "erreur-404",
+        "cat": "page-header",
+        "title": "Page introuvable (404), centrée, avec retour à l’accueil",
+        "tags": [
+            "404",
+            "erreur",
+            "introuvable",
+            "centré"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "shop-hero-plein",
+        "cat": "hero",
+        "title": "Photo plein écran et titre calé en bas",
+        "tags": [
+            "photo",
+            "plein écran",
+            "grand titre"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "photo",
+        "header": "titre-plein"
+    },
+    {
+        "id": "shop-cats-photos",
+        "cat": "shop-collections",
+        "title": "Titre, lien et catégories en photos",
+        "tags": [
+            "catégories",
+            "photos",
+            "grille"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-cats-cartes",
+        "cat": "shop-collections",
+        "title": "Titre centré et catégories en cartes",
+        "tags": [
+            "catégories",
+            "cartes",
+            "centré",
+            "gris"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-cats-liste",
+        "cat": "shop-collections",
+        "title": "Texte et liste de catégories à flèches",
+        "tags": [
+            "catégories",
+            "liste",
+            "colonnes"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-cats-bandeau",
+        "cat": "shop-collections",
+        "title": "Bandeau de six catégories en pastilles rondes",
+        "tags": [
+            "catégories",
+            "pastilles",
+            "compact"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-cats-duo",
+        "cat": "shop-collections",
+        "title": "Deux grandes cartes collection",
+        "tags": [
+            "collections",
+            "photos",
+            "deux"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-cats-sombre",
+        "cat": "shop-collections",
+        "title": "Titre, lien et catégories en cartes (sombre)",
+        "tags": [
+            "catégories",
+            "cartes",
+            "sombre"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "shop-prod-nouveautes",
+        "cat": "shop-products",
+        "title": "Nouveautés et lien « Voir tout »",
+        "tags": [
+            "nouveautés",
+            "grille",
+            "produits"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-prod-filtres",
+        "cat": "shop-products",
+        "title": "Grille filtrable par catégorie",
+        "tags": [
+            "filtres",
+            "catégories",
+            "grille"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-prod-carrousel",
+        "cat": "shop-products",
+        "title": "Carrousel des meilleures ventes",
+        "tags": [
+            "carrousel",
+            "meilleures ventes",
+            "cartes"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-prod-promos",
+        "cat": "shop-products",
+        "title": "Promotions et étiquette de remise",
+        "tags": [
+            "promotions",
+            "soldes",
+            "grille"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-prod-sombre",
+        "cat": "shop-products",
+        "title": "Produits mis en avant (sombre)",
+        "tags": [
+            "sombre",
+            "mis en avant",
+            "cartes"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "shop-prod-liste",
+        "cat": "shop-products",
+        "title": "Trois listes compactes de produits",
+        "tags": [
+            "listes",
+            "petits prix",
+            "cadeaux"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-prod-grille-overlay",
+        "cat": "shop-products",
+        "title": "Grille de produits, texte sur la photo",
+        "tags": [
+            "grille",
+            "photo",
+            "centré"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-vedette-simple",
+        "cat": "shop-products",
+        "title": "Titre centré et produit du moment",
+        "tags": [
+            "produit vedette",
+            "galerie",
+            "centré"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-vedette-gris",
+        "cat": "shop-products",
+        "title": "Best-seller, photo à droite (gris pâle)",
+        "tags": [
+            "produit vedette",
+            "best-seller",
+            "gris"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-promo-photo",
+        "cat": "shop-promo",
+        "title": "Bannière photo pleine largeur",
+        "tags": [
+            "soldes",
+            "bannière",
+            "photo"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "photo"
+    },
+    {
+        "id": "shop-promo-duo",
+        "cat": "shop-promo",
+        "title": "Deux bannières : collection et livraison",
+        "tags": [
+            "collection",
+            "livraison",
+            "bannières"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-promo-bande",
+        "cat": "shop-promo",
+        "title": "Bande d’annonce livraison et retours",
+        "tags": [
+            "annonce",
+            "livraison",
+            "bande"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-trust-bande",
+        "cat": "shop-trust",
+        "title": "Bande de quatre garanties séparées par des filets",
+        "tags": [
+            "garanties",
+            "livraison",
+            "filets",
+            "compact"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-trust-gris",
+        "cat": "shop-trust",
+        "title": "Quatre garanties en cartes centrées (fond gris)",
+        "tags": [
+            "garanties",
+            "cartes",
+            "centré"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-trust-sombre",
+        "cat": "shop-trust",
+        "title": "Bande sombre de quatre garanties en ligne",
+        "tags": [
+            "garanties",
+            "sombre",
+            "compact"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "shop-trust-paiement",
+        "cat": "shop-trust",
+        "title": "Paiement sécurisé et moyens de paiement",
+        "tags": [
+            "paiement",
+            "sécurité",
+            "compact"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-trust-logos",
+        "cat": "shop-trust",
+        "title": "Ils parlent de nous : six logos de presse",
+        "tags": [
+            "logos",
+            "presse",
+            "compact"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-look-instagram",
+        "cat": "shop-looks",
+        "title": "Galerie Instagram de six photos carrées",
+        "tags": [
+            "instagram",
+            "galerie",
+            "photos"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-look-defile",
+        "cat": "shop-looks",
+        "title": "Titre, bouton et quatre looks légendés",
+        "tags": [
+            "lookbook",
+            "photos",
+            "portrait"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-avis-produits",
+        "cat": "testimonials",
+        "title": "Trois avis avec le produit acheté (fond gris)",
+        "tags": [
+            "avis",
+            "produits",
+            "cartes",
+            "boutique"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-avis-sombre",
+        "cat": "testimonials",
+        "title": "Grand avis centré et trois chiffres (sombre)",
+        "tags": [
+            "avis",
+            "sombre",
+            "chiffres",
+            "centré"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "shop-avis-photos",
+        "cat": "testimonials",
+        "title": "Quatre avis avec photo du client",
+        "tags": [
+            "avis",
+            "photos",
+            "cartes",
+            "boutique"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-news-panneau",
+        "cat": "newsletter",
+        "title": "Panneau sombre : offre de bienvenue et inscription",
+        "tags": [
+            "newsletter",
+            "panneau",
+            "sombre",
+            "offre"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "shop-news-photo",
+        "cat": "newsletter",
+        "title": "Photo, inscription et trois avantages",
+        "tags": [
+            "newsletter",
+            "photo",
+            "coches"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-news-centre",
+        "cat": "newsletter",
+        "title": "Inscription centrée (fond gris)",
+        "tags": [
+            "newsletter",
+            "centré",
+            "compact"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-head-boutique",
+        "cat": "page-header",
+        "title": "Titre de la boutique et photo large",
+        "tags": [
+            "titre",
+            "boutique",
+            "photo"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-head-photo",
+        "cat": "page-header",
+        "title": "Titre en bas d’un panneau photo arrondi",
+        "tags": [
+            "titre",
+            "photo",
+            "panneau",
+            "boutique"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "photo"
+    },
+    {
+        "id": "shop-engage-chiffres",
+        "cat": "about",
+        "title": "Photo d’atelier, engagement et trois chiffres",
+        "tags": [
+            "engagement",
+            "fabrication",
+            "chiffres",
+            "photo"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-engage-etapes",
+        "cat": "process",
+        "title": "Comment ça marche : trois étapes de la commande",
+        "tags": [
+            "étapes",
+            "commande",
+            "livraison",
+            "icônes"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-hero-vitrine",
+        "cat": "hero",
+        "title": "Grande photo encadrée, titre et bouton",
+        "tags": [
+            "photo",
+            "épuré",
+            "boutique"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light",
+        "header": "shop-head-photo"
+    },
+    {
+        "id": "shop-prod-parcourir",
+        "cat": "shop-products",
+        "title": "Titre, puces de catégories et grille de produits",
+        "tags": [
+            "produits",
+            "filtres",
+            "boutique"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-news-plein",
+        "cat": "newsletter",
+        "title": "Inscription sur grande photo",
+        "tags": [
+            "newsletter",
+            "photo",
+            "centré"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-head-simple",
+        "cat": "page-header",
+        "title": "Titre de page compact (boutique)",
+        "tags": [
+            "titre",
+            "boutique",
+            "compact"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-catalogue",
+        "cat": "shop-products",
+        "title": "Catalogue complet : filtres, tri et « voir plus »",
+        "tags": [
+            "boutique",
+            "catalogue",
+            "filtres"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-faq",
+        "cat": "faq",
+        "title": "Questions d’avant achat : livraison, retours, paiement",
+        "tags": [
+            "boutique",
+            "livraison",
+            "retours"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-texte-livraison",
+        "cat": "content",
+        "title": "Livraison et retours (texte à compléter)",
+        "tags": [
+            "livraison",
+            "retours",
+            "texte"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-texte-cgv",
+        "cat": "content",
+        "title": "Conditions générales de vente (modèle)",
+        "tags": [
+            "cgv",
+            "légal",
+            "texte"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "vitrine-centre",
+        "cat": "hero",
+        "title": "Titre centré, note et photo panoramique",
+        "tags": [
+            "centré",
+            "photo",
+            "avis"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light",
+        "header": "titre-panorama"
+    },
+    {
+        "id": "vitrine-moitie",
+        "cat": "hero",
+        "title": "Photo bord à bord, note, bouton et garanties",
+        "tags": [
+            "photo",
+            "moitié",
+            "avis",
+            "garanties"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light",
+        "header": "titre-cote"
+    },
+    {
+        "id": "vitrine-panneau",
+        "cat": "hero",
+        "title": "Panneau photo arrondi, texte à gauche",
+        "tags": [
+            "photo",
+            "panneau",
+            "épuré"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "dark",
+        "header": "shop-head-photo"
+    },
+    {
+        "id": "vitrine-deux-panneaux",
+        "cat": "hero",
+        "title": "Panneau de texte gris et grande photo",
+        "tags": [
+            "photo",
+            "panneau",
+            "gris"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light",
+        "header": "titre-panneaux"
+    },
+    {
+        "id": "vitrine-carte",
+        "cat": "hero",
+        "title": "Carte de texte posée sur une grande photo",
+        "tags": [
+            "photo",
+            "carte",
+            "panneau"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "dark",
+        "header": "shop-head-photo"
+    },
+    {
+        "id": "titre-fil",
+        "cat": "page-header",
+        "title": "Fil d’Ariane, titre et nombre de produits",
+        "tags": [
+            "titre",
+            "catégorie",
+            "compact"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "titre-legal",
+        "cat": "page-header",
+        "title": "Titre de page légale et date de mise à jour",
+        "tags": [
+            "titre",
+            "légal",
+            "compact"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "titre-panorama",
+        "cat": "page-header",
+        "title": "Titre centré et photo panoramique",
+        "tags": [
+            "titre",
+            "photo",
+            "centré"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "titre-puces",
+        "cat": "page-header",
+        "title": "Titre et puces de catégories",
+        "tags": [
+            "titre",
+            "boutique",
+            "catégories",
+            "compact"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "titre-coordonnees",
+        "cat": "page-header",
+        "title": "Titre et coordonnées rapides",
+        "tags": [
+            "titre",
+            "contact",
+            "compact"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "rayon-notes",
+        "cat": "shop-products",
+        "title": "Les mieux notés : cinq produits carrés défilants (sombre)",
+        "tags": [
+            "mieux notés",
+            "carrousel",
+            "sombre"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "rayon-duo",
+        "cat": "shop-products",
+        "title": "Deux grands produits et titre centré",
+        "tags": [
+            "mis en avant",
+            "deux",
+            "centré"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "rayon-liste-deux",
+        "cat": "shop-products",
+        "title": "Liste compacte de six produits sur deux colonnes (gris)",
+        "tags": [
+            "liste",
+            "compact",
+            "gris"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "rayon-cote",
+        "cat": "shop-products",
+        "title": "Texte à gauche et carrousel de nouveautés",
+        "tags": [
+            "nouveautés",
+            "carrousel",
+            "colonnes"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "rayon-encadre",
+        "cat": "shop-products",
+        "title": "Panneau gris arrondi et quatre meilleures ventes",
+        "tags": [
+            "meilleures ventes",
+            "panneau",
+            "cartes"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "collection-paysage",
+        "cat": "shop-collections",
+        "title": "Titre, lien et trois catégories en paysage",
+        "tags": [
+            "catégories",
+            "photos",
+            "paysage"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "collection-liste-centree",
+        "cat": "shop-collections",
+        "title": "Liste de catégories centrée à flèches (gris)",
+        "tags": [
+            "catégories",
+            "liste",
+            "centré",
+            "gris"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "collection-puces",
+        "cat": "shop-collections",
+        "title": "Titre et puces de catégories (compact)",
+        "tags": [
+            "catégories",
+            "puces",
+            "compact"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "collection-gammes",
+        "cat": "shop-collections",
+        "title": "Trois gammes « À partir de », titre et deux boutons",
+        "tags": [
+            "gammes",
+            "prix",
+            "comparer"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "collection-quatre",
+        "cat": "shop-collections",
+        "title": "Quatre collections en portrait, légende et flèche",
+        "tags": [
+            "collections",
+            "photos",
+            "grille"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "offre-double",
+        "cat": "shop-promo",
+        "title": "Double bannière : deux offres côte à côte",
+        "tags": [
+            "offres",
+            "bannière",
+            "compact"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "offre-panneau-sombre",
+        "cat": "shop-promo",
+        "title": "Panneau sombre arrondi : texte et photo",
+        "tags": [
+            "panneau",
+            "sombre",
+            "offre"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "offre-photo-texte",
+        "cat": "shop-promo",
+        "title": "Photo et offre côte à côte",
+        "tags": [
+            "offre",
+            "photo",
+            "collection"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "offre-carte-cadeau",
+        "cat": "shop-promo",
+        "title": "Carte cadeau : texte, avantages et carte",
+        "tags": [
+            "carte cadeau",
+            "cadeau",
+            "offrir"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "offre-paliers",
+        "cat": "shop-promo",
+        "title": "Trois paliers de remise séparés par des filets (sombre)",
+        "tags": [
+            "paliers",
+            "remise",
+            "sombre"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "garantie-pictos",
+        "cat": "shop-trust",
+        "title": "Quatre garanties à pictogrammes fins (panneau gris)",
+        "tags": [
+            "garanties",
+            "icônes",
+            "compact"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "garantie-liste",
+        "cat": "shop-trust",
+        "title": "Titre et liste de quatre garanties à filets",
+        "tags": [
+            "garanties",
+            "liste",
+            "filets"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "garantie-chiffres",
+        "cat": "shop-trust",
+        "title": "Quatre chiffres de confiance séparés par des filets",
+        "tags": [
+            "chiffres",
+            "confiance",
+            "compact"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "garantie-paiement-3x",
+        "cat": "shop-trust",
+        "title": "Bandeau fin : paiement en trois fois sans frais",
+        "tags": [
+            "paiement",
+            "trois fois",
+            "compact"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "garantie-presse",
+        "cat": "shop-trust",
+        "title": "Vu dans la presse : une citation et cinq logos",
+        "tags": [
+            "presse",
+            "logos",
+            "citation"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "galerie-duo",
+        "cat": "shop-looks",
+        "title": "Deux grandes photos légendées",
+        "tags": [
+            "lookbook",
+            "photos",
+            "duo"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "galerie-couverture",
+        "cat": "shop-looks",
+        "title": "Couverture de lookbook : grande photo et titre en bas",
+        "tags": [
+            "lookbook",
+            "couverture",
+            "photo"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "photo"
+    },
+    {
+        "id": "galerie-clients",
+        "cat": "shop-looks",
+        "title": "Photos de clients en portrait (sombre)",
+        "tags": [
+            "clients",
+            "instagram",
+            "sombre"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "galerie-chapitres",
+        "cat": "shop-looks",
+        "title": "Trois chapitres du lookbook en cartes photo",
+        "tags": [
+            "lookbook",
+            "cartes photo",
+            "chapitres"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "galerie-detail",
+        "cat": "shop-looks",
+        "title": "Le look en détail : photo et liste des pièces",
+        "tags": [
+            "look",
+            "pièces",
+            "liste"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "temoin-bande",
+        "cat": "testimonials",
+        "title": "Bande : note globale et trois avis courts",
+        "tags": [
+            "avis",
+            "note",
+            "compact"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "temoin-liste",
+        "cat": "testimonials",
+        "title": "Titre et avis en liste à filets",
+        "tags": [
+            "avis",
+            "liste",
+            "filets"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "temoin-duo",
+        "cat": "testimonials",
+        "title": "Deux grands avis avec le produit acheté",
+        "tags": [
+            "avis",
+            "cartes",
+            "produits"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "temoin-compteur",
+        "cat": "testimonials",
+        "title": "Carte : nombre d’avis et un avis cité",
+        "tags": [
+            "avis",
+            "note",
+            "carte",
+            "compact"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "temoin-grille",
+        "cat": "testimonials",
+        "title": "Avis vérifiés en grille et bouton « Voir plus »",
+        "tags": [
+            "avis",
+            "grille",
+            "cartes"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "maison-manifeste",
+        "cat": "about",
+        "title": "Manifeste centré et signature",
+        "tags": [
+            "histoire",
+            "manifeste",
+            "centré"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "maison-valeurs",
+        "cat": "about",
+        "title": "Titre et quatre valeurs en liste à filets",
+        "tags": [
+            "valeurs",
+            "engagement",
+            "filets",
+            "icônes"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "maison-atelier",
+        "cat": "about",
+        "title": "Photo large de l’atelier et texte en deux colonnes",
+        "tags": [
+            "atelier",
+            "photo",
+            "histoire"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "maison-resultats",
+        "cat": "about",
+        "title": "Résultats chiffrés en quatre cartes (sombre)",
+        "tags": [
+            "chiffres",
+            "résultats",
+            "sombre",
+            "cartes"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "maison-matieres",
+        "cat": "about",
+        "title": "Trois matières en photos et leur origine (fond gris)",
+        "tags": [
+            "matières",
+            "origine",
+            "photos"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "etape-ligne",
+        "cat": "process",
+        "title": "Quatre étapes numérotées reliées par une ligne",
+        "tags": [
+            "étapes",
+            "commande",
+            "livraison",
+            "centré"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "etape-retours",
+        "cat": "process",
+        "title": "Retours en trois étapes et carte « 30 jours » (fond gris)",
+        "tags": [
+            "retours",
+            "étapes",
+            "garantie"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "etape-cartes",
+        "cat": "process",
+        "title": "Personnalisation en trois cartes",
+        "tags": [
+            "étapes",
+            "personnalisation",
+            "cartes"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "etape-compacte",
+        "cat": "process",
+        "title": "Bande compacte : quatre étapes et flèches",
+        "tags": [
+            "étapes",
+            "livraison",
+            "compact",
+            "icônes"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "etape-sombre",
+        "cat": "process",
+        "title": "Quatre étapes en colonnes à filets (sombre)",
+        "tags": [
+            "étapes",
+            "sombre",
+            "livraison"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "inscription-reseaux",
+        "cat": "newsletter",
+        "title": "Inscription et réseaux sociaux",
+        "tags": [
+            "newsletter",
+            "réseaux",
+            "colonnes"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "inscription-sombre",
+        "cat": "newsletter",
+        "title": "Inscription centrée sur fond sombre",
+        "tags": [
+            "newsletter",
+            "sombre",
+            "centré"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "inscription-avantages",
+        "cat": "newsletter",
+        "title": "Trois avantages et inscription centrée",
+        "tags": [
+            "newsletter",
+            "avantages",
+            "icônes"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "inscription-carte-photo",
+        "cat": "newsletter",
+        "title": "Carte en deux moitiés : photo et inscription",
+        "tags": [
+            "newsletter",
+            "carte",
+            "photo"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "inscription-carte-ligne",
+        "cat": "newsletter",
+        "title": "Carte compacte : icône, texte et inscription",
+        "tags": [
+            "newsletter",
+            "compact",
+            "carte"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "aide-carte-centre",
+        "cat": "faq",
+        "title": "Questions centrées dans une carte",
+        "tags": [
+            "accordéon",
+            "centré",
+            "carte"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "aide-sombre",
+        "cat": "faq",
+        "title": "Sombre : texte et questions à plat",
+        "tags": [
+            "accordéon",
+            "sombre",
+            "colonnes"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "aide-deux-themes",
+        "cat": "faq",
+        "title": "Deux thèmes : livraison et retours",
+        "tags": [
+            "accordéon",
+            "livraison",
+            "retours"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "aide-essentiel",
+        "cat": "faq",
+        "title": "L’essentiel en trois réponses visibles",
+        "tags": [
+            "sans accordéon",
+            "cartes",
+            "livraison"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "aide-photo-cote",
+        "cat": "faq",
+        "title": "Photo et questions sur les produits",
+        "tags": [
+            "accordéon",
+            "photo",
+            "produits"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "joindre-service-client",
+        "cat": "contact",
+        "title": "Service client : quatre canaux à filets",
+        "tags": [
+            "service client",
+            "téléphone",
+            "e-mail"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "joindre-commande",
+        "cat": "contact",
+        "title": "Question sur une commande et formulaire",
+        "tags": [
+            "formulaire",
+            "commande",
+            "service client"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": true,
+        "tone": "light"
+    },
+    {
+        "id": "joindre-deux-cartes",
+        "cat": "contact",
+        "title": "Deux photos : trouver une boutique, parler à un conseiller",
+        "tags": [
+            "boutique",
+            "conseiller",
+            "photos"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "joindre-bande-sombre",
+        "cat": "contact",
+        "title": "Bande sombre : téléphone, e-mail et bouton",
+        "tags": [
+            "sombre",
+            "compact",
+            "téléphone"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "joindre-retrait",
+        "cat": "contact",
+        "title": "Retrait en boutique : trois étapes et adresse",
+        "tags": [
+            "retrait",
+            "boutique",
+            "étapes"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "article-tailles",
+        "cat": "content",
+        "title": "Guide des tailles en tableau",
+        "tags": [
+            "tailles",
+            "tableau",
+            "guide"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "article-entretien",
+        "cat": "content",
+        "title": "Conseils d’entretien en liste à filets",
+        "tags": [
+            "entretien",
+            "conseils",
+            "liste"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "article-legende",
+        "cat": "content",
+        "title": "Deux grandes images légendées",
+        "tags": [
+            "images",
+            "légende",
+            "détails"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "article-citation",
+        "cat": "content",
+        "title": "Citation de presse centrée",
+        "tags": [
+            "citation",
+            "presse",
+            "centré"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "article-encadre",
+        "cat": "content",
+        "title": "Encadré « Bon à savoir » et bouton",
+        "tags": [
+            "encadré",
+            "conseil",
+            "texte"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "carnet-recents",
+        "cat": "blog",
+        "title": "Quatre derniers articles en portrait et lien",
+        "tags": [
+            "dynamique",
+            "articles",
+            "épuré"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "carnet-colonne",
+        "cat": "blog",
+        "title": "Texte à gauche et deux articles",
+        "tags": [
+            "dynamique",
+            "articles",
+            "conseils"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "carnet-sombre",
+        "cat": "blog",
+        "title": "Trois derniers articles (sombre)",
+        "tags": [
+            "dynamique",
+            "articles",
+            "sombre"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "carnet-cartes",
+        "cat": "blog",
+        "title": "Trois cartes d’articles et bouton (fond gris)",
+        "tags": [
+            "dynamique",
+            "articles",
+            "cartes",
+            "gris"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "carnet-liste",
+        "cat": "blog",
+        "title": "Sélection d’articles en liste à filets",
+        "tags": [
+            "articles",
+            "liste",
+            "filets"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "vitrine-plein-centre",
+        "cat": "hero",
+        "title": "Photo plein cadre, titre centré et bouton",
+        "tags": [
+            "photo",
+            "plein cadre",
+            "centré"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "photo",
+        "header": "titre-plein-centre"
+    },
+    {
+        "id": "vitrine-plein-bas",
+        "cat": "hero",
+        "title": "Photo plein cadre, titre en bas et phrase à droite",
+        "tags": [
+            "photo",
+            "plein cadre",
+            "collection"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "photo",
+        "header": "titre-plein"
+    },
+    {
+        "id": "vitrine-cadre-bas",
+        "cat": "hero",
+        "title": "Panneau photo arrondi, titre et bouton en bas",
+        "tags": [
+            "photo",
+            "panneau",
+            "produit"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "dark",
+        "header": "shop-head-photo"
+    },
+    {
+        "id": "vitrine-coupe",
+        "cat": "hero",
+        "title": "Texte, bouton contour et grande photo verticale",
+        "tags": [
+            "photo",
+            "coupé en deux",
+            "épuré"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light",
+        "header": "titre-cote"
+    },
+    {
+        "id": "vitrine-carte-plein",
+        "cat": "hero",
+        "title": "Photo plein cadre et carte de texte en bas",
+        "tags": [
+            "photo",
+            "plein cadre",
+            "carte"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "photo",
+        "header": "titre-plein-gauche"
+    },
+    {
+        "id": "vitrine-trois-photos",
+        "cat": "hero",
+        "title": "Titre centré et trois photos produit",
+        "tags": [
+            "centré",
+            "photos",
+            "produits"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light",
+        "header": "titre-panorama"
+    },
+    {
+        "id": "ambiance-legende",
+        "cat": "shop-ambiance",
+        "title": "Photo plein cadre et légende discrète",
+        "tags": [
+            "photo",
+            "plein cadre",
+            "légende"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "photo"
+    },
+    {
+        "id": "ambiance-bande",
+        "cat": "shop-ambiance",
+        "title": "Bande photo, titre centré et bouton",
+        "tags": [
+            "photo",
+            "plein cadre",
+            "centré"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "photo"
+    },
+    {
+        "id": "ambiance-coin",
+        "cat": "shop-ambiance",
+        "title": "Photo plein cadre, titre et lien en bas à gauche",
+        "tags": [
+            "photo",
+            "plein cadre",
+            "collection"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "photo"
+    },
+    {
+        "id": "ambiance-duo",
+        "cat": "shop-ambiance",
+        "title": "Deux photos bord à bord légendées",
+        "tags": [
+            "photos",
+            "bord à bord",
+            "duo"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "ambiance-panorama",
+        "cat": "shop-ambiance",
+        "title": "Bande panoramique et phrase centrée",
+        "tags": [
+            "photo",
+            "panoramique",
+            "phrase"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "ambiance-avis",
+        "cat": "shop-ambiance",
+        "title": "Photo plein cadre et avis client centré",
+        "tags": [
+            "photo",
+            "avis",
+            "centré"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "photo"
+    },
+    {
+        "id": "ambiance-voile",
+        "cat": "shop-ambiance",
+        "title": "Photo plein cadre, texte à gauche sur voile",
+        "tags": [
+            "photo",
+            "plein cadre",
+            "voile"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "photo"
+    },
+    {
+        "id": "rayon-nouveautes-centre",
+        "cat": "shop-products",
+        "title": "Nouveautés : titre centré, huit produits et bouton (gris)",
+        "tags": [
+            "nouveautés",
+            "grille",
+            "centré",
+            "gris"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "rayon-sombre-centre",
+        "cat": "shop-products",
+        "title": "Bande sombre : titre centré et carrousel de produits",
+        "tags": [
+            "collection",
+            "carrousel",
+            "sombre"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "rayon-nouveau-bandeau",
+        "cat": "shop-products",
+        "title": "Bandeau « Nouveau » : titre, photo produit et phrase (gris)",
+        "tags": [
+            "nouveau",
+            "lancement",
+            "panneau"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "rayon-carrousel-lien",
+        "cat": "shop-products",
+        "title": "Titre, lien « Tout voir » et carrousel de nouveautés",
+        "tags": [
+            "nouveautés",
+            "carrousel",
+            "flèches"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "rayon-trois-grands",
+        "cat": "shop-products",
+        "title": "Trois produits grand format et titre court",
+        "tags": [
+            "sélection",
+            "grand format",
+            "aéré"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "rayon-carte-photo",
+        "cat": "shop-products",
+        "title": "Photo détaillée et carte produit côte à côte",
+        "tags": [
+            "produit",
+            "photo",
+            "carte"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "rayon-petits-prix",
+        "cat": "shop-products",
+        "title": "Petits prix : bandeau de remise et produits en promotion",
+        "tags": [
+            "promotions",
+            "petits prix",
+            "soldes"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "collection-carres",
+        "cat": "shop-collections",
+        "title": "Quatre catégories en photos carrées et flèches",
+        "tags": [
+            "catégories",
+            "photos",
+            "carré",
+            "gris"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "collection-pictos",
+        "cat": "shop-collections",
+        "title": "Titre centré et six catégories en pictogrammes ronds",
+        "tags": [
+            "catégories",
+            "icônes",
+            "centré"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "collection-deux-photos",
+        "cat": "shop-collections",
+        "title": "Deux grandes photos de collection, nom et lien dessous",
+        "tags": [
+            "collections",
+            "photos",
+            "deux"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "offre-magasin",
+        "cat": "shop-promo",
+        "title": "Grande photo et remise géante « −50 % »",
+        "tags": [
+            "soldes",
+            "photo",
+            "remise"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "offre-code-photo",
+        "cat": "shop-promo",
+        "title": "Photo plein cadre, code « BIENVENUE10 » et bouton",
+        "tags": [
+            "code promo",
+            "bienvenue",
+            "photo"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "photo"
+    },
+    {
+        "id": "offre-bande",
+        "cat": "shop-promo",
+        "title": "Bande sombre de quatre messages en capitales",
+        "tags": [
+            "bande",
+            "réassurance",
+            "sombre"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "offre-centree",
+        "cat": "shop-promo",
+        "title": "Offre centrée : titre, bouton et mention (fond gris)",
+        "tags": [
+            "offre",
+            "centré",
+            "gris"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "garantie-quatre-chiffres",
+        "cat": "shop-trust",
+        "title": "Quatre chiffres clés centrés sous un filet",
+        "tags": [
+            "chiffres",
+            "confiance",
+            "compact"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "garantie-pourquoi",
+        "cat": "shop-trust",
+        "title": "Pourquoi nous ? Trois pictogrammes fins centrés",
+        "tags": [
+            "pourquoi nous",
+            "icônes",
+            "centré"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "garantie-sombre-cartes",
+        "cat": "shop-trust",
+        "title": "Titre à gauche et quatre avantages en cartes (sombre)",
+        "tags": [
+            "avantages",
+            "cartes",
+            "sombre"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "inscription-plein-cadre",
+        "cat": "newsletter",
+        "title": "Inscription centrée sur photo plein cadre",
+        "tags": [
+            "newsletter",
+            "photo",
+            "plein cadre"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "photo"
+    },
+    {
+        "id": "inscription-remise",
+        "cat": "newsletter",
+        "title": "Grand « −10 % » et inscription centrée (fond gris)",
+        "tags": [
+            "newsletter",
+            "remise",
+            "centré"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "temoin-quatre-avis",
+        "cat": "testimonials",
+        "title": "Note globale et quatre avis courts en cartes",
+        "tags": [
+            "avis",
+            "note",
+            "cartes"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "maison-presentation",
+        "cat": "about",
+        "title": "À propos : texte, deux boutons et grande photo",
+        "tags": [
+            "à propos",
+            "marque",
+            "photo"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "galerie-bord-a-bord",
+        "cat": "shop-looks",
+        "title": "Instagram bord à bord : six photos carrées sans marges",
+        "tags": [
+            "instagram",
+            "galerie",
+            "pleine largeur"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "article-bande",
+        "cat": "content",
+        "title": "Bande de texte centrée : titre court et petite phrase",
+        "tags": [
+            "texte",
+            "centré",
+            "aéré"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "titre-plein",
+        "cat": "page-header",
+        "title": "Titre calé en bas d’une photo plein cadre",
+        "tags": [
+            "titre",
+            "photo",
+            "plein cadre"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "photo"
+    },
+    {
+        "id": "titre-plein-gauche",
+        "cat": "page-header",
+        "title": "Titre à gauche, centré sur une photo plein cadre",
+        "tags": [
+            "titre",
+            "photo",
+            "plein cadre",
+            "gauche"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "photo"
+    },
+    {
+        "id": "titre-plein-centre",
+        "cat": "page-header",
+        "title": "Titre centré sur une photo plein cadre",
+        "tags": [
+            "titre",
+            "photo",
+            "plein cadre",
+            "centré"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "photo"
+    },
+    {
+        "id": "titre-cote",
+        "cat": "page-header",
+        "title": "Titre et photo côte à côte",
+        "tags": [
+            "titre",
+            "photo",
+            "deux colonnes"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "titre-sombre",
+        "cat": "page-header",
+        "title": "Titre et photo côte à côte (sombre)",
+        "tags": [
+            "titre",
+            "photo",
+            "sombre"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "entree-note-centree",
+        "cat": "hero",
+        "title": "Photo plein cadre, note, titre centré et coches",
+        "tags": [
+            "photo",
+            "plein cadre",
+            "avis",
+            "garanties"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "photo",
+        "header": "titre-plein-centre"
+    },
+    {
+        "id": "entree-gauche-coches",
+        "cat": "hero",
+        "title": "Photo plein cadre, note, bénéfices et garanties à gauche",
+        "tags": [
+            "photo",
+            "plein cadre",
+            "avis",
+            "bénéfices"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "photo",
+        "header": "titre-plein-gauche"
+    },
+    {
+        "id": "entree-carte-photo",
+        "cat": "hero",
+        "title": "Carte grise avec note et panneau photo",
+        "tags": [
+            "photo",
+            "carte",
+            "avis",
+            "gris"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light",
+        "header": "titre-panneaux"
+    },
+    {
+        "id": "benefice-icones",
+        "cat": "shop-benefits",
+        "title": "Titre centré et six bénéfices à icône",
+        "tags": [
+            "bénéfices",
+            "icônes",
+            "compact"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "benefice-photo-points",
+        "cat": "shop-benefits",
+        "title": "Panneau gris : photo, titre et quatre points",
+        "tags": [
+            "bénéfices",
+            "photo",
+            "panneau"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "benefice-chiffres-photo",
+        "cat": "shop-benefits",
+        "title": "Photo et trois résultats chiffrés à filets",
+        "tags": [
+            "résultats",
+            "chiffres",
+            "photo"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "benefice-pourquoi-numeros",
+        "cat": "shop-benefits",
+        "title": "Pourquoi nous ? Trois raisons numérotées à filets (sombre)",
+        "tags": [
+            "pourquoi nous",
+            "liste numérotée",
+            "sombre"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "temoin-cartes-ligne",
+        "cat": "testimonials",
+        "title": "Titre centré et quatre avis vérifiés",
+        "tags": [
+            "avis",
+            "cartes",
+            "achat vérifié"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "temoin-bande-sombre",
+        "cat": "testimonials",
+        "title": "Bande sombre de trois avis et grand avis centré",
+        "tags": [
+            "avis",
+            "sombre",
+            "citation"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "temoin-presse-cartes",
+        "cat": "testimonials",
+        "title": "Trois citations presse en cartes (sombre)",
+        "tags": [
+            "presse",
+            "citations",
+            "sombre"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "temoin-portes-par-vous",
+        "cat": "testimonials",
+        "title": "Photos de clients et produits portés",
+        "tags": [
+            "avis",
+            "photos clients",
+            "produits"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "recit-alterne",
+        "cat": "about",
+        "title": "Deux rangées alternées : photo et carte texte",
+        "tags": [
+            "histoire",
+            "alterné",
+            "photo",
+            "cartes"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "recit-grande-photo",
+        "cat": "about",
+        "title": "Grande photo et notre histoire (fond gris)",
+        "tags": [
+            "histoire",
+            "photo",
+            "gris"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "recit-panneau-sombre",
+        "cat": "about",
+        "title": "Panneau sombre de texte et photo côte à côte",
+        "tags": [
+            "histoire",
+            "sombre",
+            "photo",
+            "panneau"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "etape-photos-numeros",
+        "cat": "process",
+        "title": "Comment ça marche : trois photos numérotées",
+        "tags": [
+            "étapes",
+            "photos",
+            "centré",
+            "essai"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "aide-essai-garantie",
+        "cat": "faq",
+        "title": "Carte centrée : essai de 30 jours et note",
+        "tags": [
+            "garantie",
+            "essai",
+            "note",
+            "centré"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "collection-bulles",
+        "cat": "shop-collections",
+        "title": "Titre centré et six catégories en bulles photo",
+        "tags": [
+            "catégories",
+            "bulles",
+            "navigation"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "rayon-complete-achat",
+        "cat": "shop-products",
+        "title": "Photo produit, fiche et « Complétez votre achat »",
+        "tags": [
+            "produit",
+            "ventes croisées",
+            "fiche"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "rayon-raison-photo",
+        "cat": "shop-products",
+        "title": "Raison numérotée, photo à gauche (liste de raisons)",
+        "tags": [
+            "raisons",
+            "listicle",
+            "photo"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "rayon-raison-photo-droite",
+        "cat": "shop-products",
+        "title": "Raison numérotée, photo à droite (liste de raisons)",
+        "tags": [
+            "raisons",
+            "listicle",
+            "photo"
+        ],
+        "level": "simple",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "offre-essai-nuits",
+        "cat": "shop-promo",
+        "title": "Bande sombre « 100 nuits d’essai » et bouton",
+        "tags": [
+            "essai",
+            "garantie",
+            "sombre"
+        ],
+        "level": "simple",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "shop-hero-split",
+        "cat": "hero",
+        "title": "Texte et photo produit à étiquette prix",
+        "tags": [
+            "photo",
+            "prix",
+            "avis",
+            "gris"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light",
+        "header": "titre-cote"
+    },
+    {
+        "id": "shop-hero-marque",
+        "cat": "hero",
+        "title": "Nom de marque géant et photo large",
+        "tags": [
+            "grand titre",
+            "marque",
+            "photo"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light",
+        "header": "titre-geant"
+    },
+    {
+        "id": "shop-hero-mosaique",
+        "cat": "hero",
+        "title": "Texte et mosaïque de trois catégories",
+        "tags": [
+            "mosaïque",
+            "catégories",
+            "photos"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light",
+        "header": "titre-cote"
+    },
+    {
+        "id": "shop-hero-sombre",
+        "cat": "hero",
+        "title": "Texte, puces de réassurance et photo (sombre)",
+        "tags": [
+            "sombre",
+            "photo",
+            "réassurance"
+        ],
+        "level": "creatif",
+        "dark": true,
+        "form": false,
+        "tone": "dark",
+        "header": "titre-sombre"
+    },
+    {
+        "id": "shop-hero-promo",
+        "cat": "hero",
+        "title": "Offre de lancement et photo à pastille",
+        "tags": [
+            "promotion",
+            "offre",
+            "photo"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light",
+        "header": "titre-cote"
+    },
+    {
+        "id": "shop-hero-categories",
+        "cat": "hero",
+        "title": "Texte centré et rangée de catégories",
+        "tags": [
+            "centré",
+            "catégories",
+            "photos"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light",
+        "header": "titre-panorama"
+    },
+    {
+        "id": "shop-hero-editorial",
+        "cat": "hero",
+        "title": "Très grand titre, petite photo et collection",
+        "tags": [
+            "grand titre",
+            "éditorial",
+            "photo",
+            "magazine"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light",
+        "header": "titre-geant"
+    },
+    {
+        "id": "shop-cats-mosaique",
+        "cat": "shop-collections",
+        "title": "Mosaïque de trois collections",
+        "tags": [
+            "collections",
+            "mosaïque",
+            "photos"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-cats-onglets",
+        "cat": "shop-collections",
+        "title": "Trois univers numérotés à filets",
+        "tags": [
+            "collections",
+            "numéros",
+            "éditorial",
+            "magazine"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-prod-offre",
+        "cat": "shop-products",
+        "title": "Carte d’offre et produits mis en avant",
+        "tags": [
+            "offre",
+            "photo",
+            "mis en avant"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-prod-duo-photo",
+        "cat": "shop-products",
+        "title": "Photo d’ambiance et quatre best-sellers",
+        "tags": [
+            "best-sellers",
+            "photo",
+            "verre"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-vedette-details",
+        "cat": "shop-products",
+        "title": "Produit vedette et trois caractéristiques",
+        "tags": [
+            "produit vedette",
+            "fabrication",
+            "garantie"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-promo-code",
+        "cat": "shop-promo",
+        "title": "Code de bienvenue sur panneau sombre",
+        "tags": [
+            "code promo",
+            "bienvenue",
+            "sombre"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "shop-look-mosaique",
+        "cat": "shop-looks",
+        "title": "Mosaïque lookbook : une grande photo et quatre petites",
+        "tags": [
+            "lookbook",
+            "mosaïque",
+            "photos",
+            "verre"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-look-sombre",
+        "cat": "shop-looks",
+        "title": "Texte et deux photos décalées (sombre)",
+        "tags": [
+            "lookbook",
+            "sombre",
+            "photos"
+        ],
+        "level": "creatif",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "vitrine-nom-photo",
+        "cat": "hero",
+        "title": "Nom de marque géant sur panneau photo",
+        "tags": [
+            "grand titre",
+            "marque",
+            "photo"
+        ],
+        "level": "creatif",
+        "dark": true,
+        "form": false,
+        "tone": "dark",
+        "header": "shop-head-photo"
+    },
+    {
+        "id": "vitrine-bannieres",
+        "cat": "hero",
+        "title": "Texte et trois bannières photo d’offres",
+        "tags": [
+            "promotion",
+            "photos",
+            "offres"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light",
+        "header": "titre-cote"
+    },
+    {
+        "id": "vitrine-liste",
+        "cat": "hero",
+        "title": "Grande photo et liste de catégories à flèches",
+        "tags": [
+            "photo",
+            "catégories",
+            "liste"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light",
+        "header": "titre-cote"
+    },
+    {
+        "id": "vitrine-deux-offres",
+        "cat": "hero",
+        "title": "Deux offres côte à côte : photo et fond gris",
+        "tags": [
+            "promotion",
+            "offres",
+            "photo"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light",
+        "header": "titre-panneaux"
+    },
+    {
+        "id": "titre-geant",
+        "cat": "page-header",
+        "title": "Nom de page géant et introduction",
+        "tags": [
+            "titre",
+            "grand titre",
+            "éditorial"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "titre-panneaux",
+        "cat": "page-header",
+        "title": "Panneau de titre gris et photo côte à côte",
+        "tags": [
+            "titre",
+            "catégorie",
+            "photo",
+            "panneau"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "titre-retours",
+        "cat": "page-header",
+        "title": "Titre centré, carte « 30 jours » et garanties",
+        "tags": [
+            "titre",
+            "livraison",
+            "retours",
+            "centré"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "titre-sommaire",
+        "cat": "page-header",
+        "title": "Titre et sommaire de la page à filets",
+        "tags": [
+            "titre",
+            "sommaire",
+            "aide",
+            "légal"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "rayon-titre-geant",
+        "cat": "shop-products",
+        "title": "Très grand titre, filet et quatre nouveautés",
+        "tags": [
+            "grand titre",
+            "nouveautés",
+            "éditorial"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "rayon-bandeau-photo",
+        "cat": "shop-products",
+        "title": "Bandeau photo et cartes produit qui le chevauchent",
+        "tags": [
+            "photo",
+            "mis en avant",
+            "cartes"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "photo"
+    },
+    {
+        "id": "rayon-grand-petit",
+        "cat": "shop-products",
+        "title": "Un grand produit mis en avant et quatre petits",
+        "tags": [
+            "mis en avant",
+            "asymétrique",
+            "grille"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "rayon-coffret",
+        "cat": "shop-products",
+        "title": "Coffret : photo, contenu article par article et total",
+        "tags": [
+            "coffret",
+            "offre",
+            "kit"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "collection-index",
+        "cat": "shop-collections",
+        "title": "Index des collections en très grands noms",
+        "tags": [
+            "collections",
+            "éditorial",
+            "liste",
+            "magazine"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "collection-panneau-sombre",
+        "cat": "shop-collections",
+        "title": "Panneau sombre, texte et trois catégories",
+        "tags": [
+            "catégories",
+            "panneau",
+            "sombre"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "collection-arches",
+        "cat": "shop-collections",
+        "title": "Trois collections en arches, noms centrés",
+        "tags": [
+            "collections",
+            "arches",
+            "centré"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "collection-defile",
+        "cat": "shop-collections",
+        "title": "Texte à gauche et collections en photos qui défilent",
+        "tags": [
+            "collections",
+            "défilement",
+            "photos"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "offre-geant",
+        "cat": "shop-promo",
+        "title": "Très grand pourcentage et photo large",
+        "tags": [
+            "fin de série",
+            "typographie",
+            "photo"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "offre-panneau-verre",
+        "cat": "shop-promo",
+        "title": "Panneau photo et carte d’offre en verre",
+        "tags": [
+            "vente privée",
+            "photo",
+            "verre"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "photo"
+    },
+    {
+        "id": "offre-kit",
+        "cat": "shop-promo",
+        "title": "Kit de bienvenue : contenu offert et total",
+        "tags": [
+            "kit de bienvenue",
+            "offert",
+            "première commande"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "offre-agenda",
+        "cat": "shop-promo",
+        "title": "Calendrier des prochaines offres (sombre)",
+        "tags": [
+            "calendrier",
+            "à venir",
+            "sombre",
+            "liste"
+        ],
+        "level": "creatif",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "garantie-photo",
+        "cat": "shop-trust",
+        "title": "Photo, carte en verre et trois garanties",
+        "tags": [
+            "garanties",
+            "photo",
+            "verre"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "garantie-satisfait",
+        "cat": "shop-trust",
+        "title": "Satisfait ou remboursé : promesse et carte « 30 jours »",
+        "tags": [
+            "garantie",
+            "remboursement",
+            "centré"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "garantie-panneau-sombre",
+        "cat": "shop-trust",
+        "title": "Panneau sombre : titre et quatre engagements",
+        "tags": [
+            "engagements",
+            "panneau",
+            "sombre"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "garantie-avis",
+        "cat": "shop-trust",
+        "title": "Carte : nombre d’avis cinq étoiles et une citation",
+        "tags": [
+            "avis",
+            "note",
+            "carte"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "galerie-magazine",
+        "cat": "shop-looks",
+        "title": "Magazine : grande photo, titre et seconde photo",
+        "tags": [
+            "lookbook",
+            "éditorial",
+            "asymétrique"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "galerie-numerotee",
+        "cat": "shop-looks",
+        "title": "Trois looks numérotés, filets et photos",
+        "tags": [
+            "lookbook",
+            "numéros",
+            "filets"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "galerie-panoramique",
+        "cat": "shop-looks",
+        "title": "Une photo panoramique et trois photos alignées",
+        "tags": [
+            "galerie",
+            "panoramique",
+            "photos"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "galerie-triptyque",
+        "cat": "shop-looks",
+        "title": "Triptyque : trois photos centrées (sombre)",
+        "tags": [
+            "lookbook",
+            "triptyque",
+            "sombre"
+        ],
+        "level": "creatif",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "temoin-photo",
+        "cat": "testimonials",
+        "title": "Grande photo client et avis",
+        "tags": [
+            "avis",
+            "photo",
+            "asymétrique"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "temoin-panneau",
+        "cat": "testimonials",
+        "title": "Panneau photo et avis en verre",
+        "tags": [
+            "avis",
+            "photo",
+            "verre",
+            "panneau"
+        ],
+        "level": "creatif",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "temoin-ambassadeurs",
+        "cat": "testimonials",
+        "title": "Cartes portrait d’ambassadeurs et note (sombre)",
+        "tags": [
+            "avis",
+            "portraits",
+            "sombre",
+            "carrousel"
+        ],
+        "level": "creatif",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "temoin-presse",
+        "cat": "testimonials",
+        "title": "Grande citation presse centrée et logos",
+        "tags": [
+            "presse",
+            "citation",
+            "logos",
+            "centré"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "maison-fondatrice",
+        "cat": "about",
+        "title": "Le mot de la fondatrice et grand portrait",
+        "tags": [
+            "histoire",
+            "portrait",
+            "lettre"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "maison-panneau",
+        "cat": "about",
+        "title": "Panneau photo, grand titre et trois chiffres",
+        "tags": [
+            "photo",
+            "panneau",
+            "chiffres",
+            "fabrication"
+        ],
+        "level": "creatif",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "maison-histoire",
+        "cat": "about",
+        "title": "Notre histoire en quatre dates sur une frise",
+        "tags": [
+            "histoire",
+            "dates",
+            "frise"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "maison-deux-photos",
+        "cat": "about",
+        "title": "Grande photo, texte et seconde photo alignée",
+        "tags": [
+            "histoire",
+            "photos",
+            "asymétrique"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "etape-photo-liste",
+        "cat": "process",
+        "title": "Grande photo et quatre étapes de fabrication",
+        "tags": [
+            "étapes",
+            "fabrication",
+            "photo",
+            "filets"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "etape-photos",
+        "cat": "process",
+        "title": "Trois étapes illustrées par une photo",
+        "tags": [
+            "étapes",
+            "photos",
+            "fabrication"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "etape-grands-numeros",
+        "cat": "process",
+        "title": "Grands numéros en liste éditoriale",
+        "tags": [
+            "étapes",
+            "éditorial",
+            "filets",
+            "numéros"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "etape-panneau",
+        "cat": "process",
+        "title": "Panneau photo et trois étapes en verre",
+        "tags": [
+            "étapes",
+            "photo",
+            "verre",
+            "panneau"
+        ],
+        "level": "creatif",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "inscription-geant",
+        "cat": "newsletter",
+        "title": "Très grand titre et inscription",
+        "tags": [
+            "newsletter",
+            "grand titre",
+            "éditorial"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "inscription-photo-carte",
+        "cat": "newsletter",
+        "title": "Panneau photo et carte d’inscription",
+        "tags": [
+            "newsletter",
+            "photo",
+            "panneau",
+            "carte"
+        ],
+        "level": "creatif",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "inscription-carte-cadeau",
+        "cat": "newsletter",
+        "title": "Carte de bienvenue −10 % et inscription",
+        "tags": [
+            "newsletter",
+            "offre",
+            "code"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "inscription-bienvenue",
+        "cat": "newsletter",
+        "title": "Photo bord à bord et offre de bienvenue",
+        "tags": [
+            "newsletter",
+            "photo",
+            "offre",
+            "pleine largeur"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "aide-geant",
+        "cat": "faq",
+        "title": "Très grand titre et questions à plat",
+        "tags": [
+            "accordéon",
+            "grand titre",
+            "éditorial"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "aide-photo",
+        "cat": "faq",
+        "title": "Panneau photo et questions en carte",
+        "tags": [
+            "accordéon",
+            "photo",
+            "panneau"
+        ],
+        "level": "creatif",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "aide-tailles",
+        "cat": "faq",
+        "title": "Guide des tailles et questions",
+        "tags": [
+            "tailles",
+            "tableau",
+            "accordéon"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "aide-suivi",
+        "cat": "faq",
+        "title": "Étapes d’une commande et questions de suivi",
+        "tags": [
+            "suivi",
+            "commande",
+            "accordéon"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "joindre-photo-formulaire",
+        "cat": "contact",
+        "title": "Panneau photo et formulaire en carte",
+        "tags": [
+            "formulaire",
+            "photo",
+            "panneau"
+        ],
+        "level": "creatif",
+        "dark": true,
+        "form": true,
+        "tone": "dark"
+    },
+    {
+        "id": "joindre-grand-email",
+        "cat": "contact",
+        "title": "Très grand titre et adresses par sujet",
+        "tags": [
+            "e-mail",
+            "grand titre",
+            "éditorial"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "joindre-boutique-sombre",
+        "cat": "contact",
+        "title": "Sombre : photo de la boutique et horaires",
+        "tags": [
+            "boutique",
+            "horaires",
+            "sombre"
+        ],
+        "level": "creatif",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "joindre-conseiller",
+        "cat": "contact",
+        "title": "Portrait du conseiller, son mot et ses canaux",
+        "tags": [
+            "conseiller",
+            "portrait",
+            "service client"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "article-marque",
+        "cat": "content",
+        "title": "Photo et grande déclaration de marque",
+        "tags": [
+            "marque",
+            "histoire",
+            "photo"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "article-matieres",
+        "cat": "content",
+        "title": "Panneau photo et fiche matière",
+        "tags": [
+            "matières",
+            "composition",
+            "photo"
+        ],
+        "level": "creatif",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "article-chapitres",
+        "cat": "content",
+        "title": "Histoire de la marque en chapitres datés",
+        "tags": [
+            "histoire",
+            "dates",
+            "éditorial"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "article-fondateur",
+        "cat": "content",
+        "title": "Mot du fondateur et portrait (sombre)",
+        "tags": [
+            "fondateur",
+            "lettre",
+            "portrait",
+            "sombre"
+        ],
+        "level": "creatif",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "carnet-une",
+        "cat": "blog",
+        "title": "Article à la une sur grand panneau photo",
+        "tags": [
+            "à la une",
+            "photo",
+            "article"
+        ],
+        "level": "creatif",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "carnet-histoires",
+        "cat": "blog",
+        "title": "Histoires de clients en photos verticales",
+        "tags": [
+            "clients",
+            "histoires",
+            "photos",
+            "défilement"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "carnet-guides",
+        "cat": "blog",
+        "title": "Guides pratiques numérotés et photo",
+        "tags": [
+            "guides",
+            "liste",
+            "photo"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "carnet-rubriques",
+        "cat": "blog",
+        "title": "Trois rubriques du journal en grandes photos",
+        "tags": [
+            "rubriques",
+            "photos",
+            "journal"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "vitrine-titre-large",
+        "cat": "hero",
+        "title": "Titre géant sur deux lignes et grande photo large",
+        "tags": [
+            "grand titre",
+            "photo",
+            "éditorial"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light",
+        "header": "titre-geant"
+    },
+    {
+        "id": "vitrine-produit-star",
+        "cat": "hero",
+        "title": "Produit vedette : nom géant, prix et photo",
+        "tags": [
+            "produit",
+            "prix",
+            "gris"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light",
+        "header": "titre-cote"
+    },
+    {
+        "id": "vitrine-deux-plein",
+        "cat": "hero",
+        "title": "Deux collections en photos plein cadre",
+        "tags": [
+            "photo",
+            "plein cadre",
+            "collections"
+        ],
+        "level": "creatif",
+        "dark": true,
+        "form": false,
+        "tone": "dark",
+        "header": "titre-plein"
+    },
+    {
+        "id": "vitrine-plein-garanties",
+        "cat": "hero",
+        "title": "Photo plein cadre et quatre garanties en bas",
+        "tags": [
+            "photo",
+            "plein cadre",
+            "garanties"
+        ],
+        "level": "creatif",
+        "dark": true,
+        "form": false,
+        "tone": "photo",
+        "header": "titre-plein-gauche"
+    },
+    {
+        "id": "ambiance-carte-produit",
+        "cat": "shop-ambiance",
+        "title": "Photo plein cadre et carte produit",
+        "tags": [
+            "photo",
+            "produit",
+            "carte"
+        ],
+        "level": "creatif",
+        "dark": true,
+        "form": false,
+        "tone": "photo"
+    },
+    {
+        "id": "ambiance-nom-geant",
+        "cat": "shop-ambiance",
+        "title": "Photo plein cadre et nom de collection géant",
+        "tags": [
+            "photo",
+            "grand titre",
+            "collection"
+        ],
+        "level": "creatif",
+        "dark": true,
+        "form": false,
+        "tone": "photo"
+    },
+    {
+        "id": "ambiance-moitie",
+        "cat": "shop-ambiance",
+        "title": "Moitié photo bord à bord, moitié texte (sombre)",
+        "tags": [
+            "photo",
+            "bord à bord",
+            "sombre"
+        ],
+        "level": "creatif",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "ambiance-triptyque",
+        "cat": "shop-ambiance",
+        "title": "Triptyque bord à bord : trois collections",
+        "tags": [
+            "photos",
+            "triptyque",
+            "collections"
+        ],
+        "level": "creatif",
+        "dark": true,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "rayon-photo-bord",
+        "cat": "shop-products",
+        "title": "Photo bord à bord et quatre produits en grille",
+        "tags": [
+            "photo",
+            "bord à bord",
+            "best-sellers"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "rayon-alterne",
+        "cat": "shop-products",
+        "title": "Trois produits en rangées alternées photo et texte",
+        "tags": [
+            "mis en avant",
+            "alterné",
+            "photo"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "rayon-bento-duo",
+        "cat": "shop-products",
+        "title": "Carte produit sombre et grande photo en situation",
+        "tags": [
+            "meilleure vente",
+            "mosaïque",
+            "photo"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "collection-selection",
+        "cat": "shop-collections",
+        "title": "Galerie de produits en mosaïque, photo centrale haute",
+        "tags": [
+            "produits",
+            "mosaïque",
+            "sélection"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "collection-photo-cartes",
+        "cat": "shop-collections",
+        "title": "Photo, texte centré et deux cartes collection",
+        "tags": [
+            "collections",
+            "photo",
+            "cartes"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "offre-deux-photos",
+        "cat": "shop-promo",
+        "title": "Deux offres sur photo, texte en bas et bouton",
+        "tags": [
+            "offres",
+            "photo",
+            "bannières"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "garantie-avantages-photo",
+        "cat": "shop-trust",
+        "title": "Titre large, avantages en cartes grises et photo produit",
+        "tags": [
+            "avantages",
+            "cartes",
+            "photo produit"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "maison-numeros",
+        "cat": "about",
+        "title": "Grande photo et liste numérotée 01-02-03 à filets",
+        "tags": [
+            "à propos",
+            "liste numérotée",
+            "photo"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "entree-mosaique",
+        "cat": "hero",
+        "title": "Panneau photo avec note et trois catégories dessous",
+        "tags": [
+            "photo",
+            "panneau",
+            "catégories",
+            "avis"
+        ],
+        "level": "creatif",
+        "dark": true,
+        "form": false,
+        "tone": "dark",
+        "header": "shop-head-photo"
+    },
+    {
+        "id": "entree-solde-duo",
+        "cat": "hero",
+        "title": "Panneau soldes et deux produits empilés",
+        "tags": [
+            "promotion",
+            "soldes",
+            "photo",
+            "produits"
+        ],
+        "level": "creatif",
+        "dark": true,
+        "form": false,
+        "tone": "dark",
+        "header": "shop-head-photo"
+    },
+    {
+        "id": "entree-deux-panneaux",
+        "cat": "hero",
+        "title": "Deux grands panneaux photo côte à côte",
+        "tags": [
+            "photo",
+            "panneaux",
+            "collections"
+        ],
+        "level": "creatif",
+        "dark": true,
+        "form": false,
+        "tone": "dark",
+        "header": "shop-head-photo"
+    },
+    {
+        "id": "benefice-photo-specs",
+        "cat": "shop-benefits",
+        "title": "Grande photo et caractéristiques sur panneau sombre",
+        "tags": [
+            "caractéristiques",
+            "photo",
+            "sombre"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "comparatif-nous-eux",
+        "cat": "shop-benefits",
+        "title": "Eux ou nous : croix, coches et photos sur panneau gris",
+        "tags": [
+            "comparatif",
+            "avant après",
+            "panneau"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "temoin-photos-alternees",
+        "cat": "testimonials",
+        "title": "Photos clients et avis en alternance",
+        "tags": [
+            "avis",
+            "photos",
+            "note"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "temoin-avatars",
+        "cat": "testimonials",
+        "title": "Titre, deux boutons et avis à initiale",
+        "tags": [
+            "avis",
+            "boutons",
+            "note"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "temoin-avant-apres",
+        "cat": "testimonials",
+        "title": "Avant / après en photos et avis courts",
+        "tags": [
+            "avis",
+            "avant après",
+            "photos"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "etape-sombre-quatre",
+        "cat": "process",
+        "title": "Trois étapes en photos et une en texte (sombre)",
+        "tags": [
+            "étapes",
+            "photos",
+            "sombre",
+            "fabrication"
+        ],
+        "level": "creatif",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "etape-resultats-frise",
+        "cat": "process",
+        "title": "Frise des résultats : quatre jalons (fond gris)",
+        "tags": [
+            "résultats",
+            "frise",
+            "jalons"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "rayon-moments",
+        "cat": "shop-products",
+        "title": "Quatre moments d’usage en photos verticales",
+        "tags": [
+            "usages",
+            "photos",
+            "quotidien"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "rayon-routine",
+        "cat": "shop-products",
+        "title": "Routine en trois étapes et remise sur l’ensemble",
+        "tags": [
+            "routine",
+            "étapes",
+            "ensemble"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "offre-pack",
+        "cat": "shop-promo",
+        "title": "Pack découverte : contenu, prix barré et bouton",
+        "tags": [
+            "pack",
+            "offre groupée",
+            "prix"
+        ],
+        "level": "creatif",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "contacter-questions",
+        "cat": "contact",
+        "title": "Formulaire et questions fréquentes",
+        "tags": [
+            "formulaire",
+            "accordéon",
+            "FAQ"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": true,
+        "tone": "light"
+    },
+    {
+        "id": "contenu-article",
+        "cat": "content",
+        "title": "Article avec encart fixe",
+        "tags": [
+            "article",
+            "texte",
+            "encart"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "questions-onglets",
+        "cat": "faq",
+        "title": "Questions classées par thème, en onglets",
+        "tags": [
+            "accordéon",
+            "onglets",
+            "thèmes"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-hero-cadre",
+        "cat": "hero",
+        "title": "Panneau photo et produit du moment",
+        "tags": [
+            "photo",
+            "panneau",
+            "produit",
+            "cadre"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "photo",
+        "header": "shop-head-photo"
+    },
+    {
+        "id": "shop-hero-produits",
+        "cat": "hero",
+        "title": "Texte centré et carrousel de produits",
+        "tags": [
+            "centré",
+            "produits",
+            "carrousel"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light",
+        "header": "titre-panorama"
+    },
+    {
+        "id": "shop-prod-look",
+        "cat": "shop-products",
+        "title": "Photo d’ambiance à repères et produits du look",
+        "tags": [
+            "shop the look",
+            "photo",
+            "liste"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "shop-avis-note",
+        "cat": "testimonials",
+        "title": "Note globale, répartition et trois avis vérifiés",
+        "tags": [
+            "avis",
+            "note",
+            "répartition",
+            "boutique"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "vitrine-gammes",
+        "cat": "hero",
+        "title": "Titre centré, deux boutons et trois gammes",
+        "tags": [
+            "centré",
+            "gammes",
+            "prix"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light",
+        "header": "titre-panorama"
+    },
+    {
+        "id": "vitrine-nouveautes",
+        "cat": "hero",
+        "title": "Texte, note et quatre nouveautés",
+        "tags": [
+            "produits",
+            "nouveautés",
+            "avis",
+            "gris"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light",
+        "header": "titre-cote"
+    },
+    {
+        "id": "vitrine-mosaique",
+        "cat": "hero",
+        "title": "Panneau photo, deux collections et bande de garanties",
+        "tags": [
+            "mosaïque",
+            "photo",
+            "collections",
+            "garanties"
+        ],
+        "level": "avance",
+        "dark": true,
+        "form": false,
+        "tone": "dark",
+        "header": "shop-head-photo"
+    },
+    {
+        "id": "titre-aide",
+        "cat": "page-header",
+        "title": "Titre centré et quatre rubriques d’aide",
+        "tags": [
+            "titre",
+            "aide",
+            "cartes",
+            "centré"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "titre-categorie",
+        "cat": "page-header",
+        "title": "Catégorie : fil d’Ariane, sous-catégories et photo",
+        "tags": [
+            "titre",
+            "catégorie",
+            "photo",
+            "puces"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "titre-maison",
+        "cat": "page-header",
+        "title": "À propos : titre, photo et chiffres (sombre)",
+        "tags": [
+            "titre",
+            "à propos",
+            "chiffres",
+            "sombre"
+        ],
+        "level": "avance",
+        "dark": true,
+        "form": false,
+        "tone": "dark"
+    },
+    {
+        "id": "rayon-onglets",
+        "cat": "shop-products",
+        "title": "Onglets : nouveautés, meilleures ventes et promotions",
+        "tags": [
+            "onglets",
+            "nouveautés",
+            "promotions"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "rayon-offres",
+        "cat": "shop-products",
+        "title": "Trois formules en cartes, « Meilleure offre » et note",
+        "tags": [
+            "formules",
+            "offres",
+            "comparatif"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "rayon-vedette-associes",
+        "cat": "shop-products",
+        "title": "Produit vedette et quatre produits à associer",
+        "tags": [
+            "produit vedette",
+            "associer",
+            "liste"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "collection-onglets",
+        "cat": "shop-collections",
+        "title": "Collections en onglets : photo, texte et fiche",
+        "tags": [
+            "collections",
+            "onglets",
+            "fiche"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "collection-bento",
+        "cat": "shop-collections",
+        "title": "Mosaïque : collection vedette, collection et catégories",
+        "tags": [
+            "collections",
+            "mosaïque",
+            "catégories"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "collection-accordeon",
+        "cat": "shop-collections",
+        "title": "Collections en accordéon et grande photo",
+        "tags": [
+            "collections",
+            "accordéon",
+            "photo"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "offre-formules",
+        "cat": "shop-promo",
+        "title": "Trois formules en cartes, dont la meilleure offre",
+        "tags": [
+            "formules",
+            "lots",
+            "cartes",
+            "prix"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "offre-bento",
+        "cat": "shop-promo",
+        "title": "Mosaïque d’offres et produits en promotion",
+        "tags": [
+            "mosaïque",
+            "soldes",
+            "produits"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "offre-conditions",
+        "cat": "shop-promo",
+        "title": "Offre, code et conditions en accordéon",
+        "tags": [
+            "code promo",
+            "conditions",
+            "accordéon"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "garantie-onglets",
+        "cat": "shop-trust",
+        "title": "Livraison, retours, paiement et service en onglets",
+        "tags": [
+            "onglets",
+            "livraison",
+            "retours",
+            "paiement"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "garantie-bento",
+        "cat": "shop-trust",
+        "title": "Mosaïque : note, suivi de livraison, retours et paiement",
+        "tags": [
+            "mosaïque",
+            "garanties",
+            "avis",
+            "livraison"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "garantie-comparatif",
+        "cat": "shop-trust",
+        "title": "Comparatif : ce qui est inclus chez nous et ailleurs",
+        "tags": [
+            "comparatif",
+            "tableau",
+            "garanties"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "galerie-onglets",
+        "cat": "shop-looks",
+        "title": "Trois collections en onglets : photos et texte",
+        "tags": [
+            "onglets",
+            "lookbook",
+            "collections"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "galerie-bento",
+        "cat": "shop-looks",
+        "title": "Mosaïque régulière : photos, carte texte et lien",
+        "tags": [
+            "mosaïque",
+            "galerie",
+            "lookbook"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "galerie-saison",
+        "cat": "shop-looks",
+        "title": "Lookbook complet : trois looks et les pièces de la collection",
+        "tags": [
+            "lookbook",
+            "produits",
+            "collection"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "temoin-onglets",
+        "cat": "testimonials",
+        "title": "Avis classés par thème, en onglets",
+        "tags": [
+            "avis",
+            "onglets",
+            "cartes"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "temoin-mosaique",
+        "cat": "testimonials",
+        "title": "Mosaïque : note, photo client, avis et chiffre",
+        "tags": [
+            "avis",
+            "mosaïque",
+            "note",
+            "photo"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "temoin-mieux-notes",
+        "cat": "testimonials",
+        "title": "Grand avis et produits les mieux notés",
+        "tags": [
+            "avis",
+            "produits",
+            "note",
+            "boutique"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "maison-onglets",
+        "cat": "about",
+        "title": "Matières, atelier et engagements en onglets",
+        "tags": [
+            "onglets",
+            "engagement",
+            "photo"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "maison-engagements",
+        "cat": "about",
+        "title": "Engagements en accordéon, photo et chiffres",
+        "tags": [
+            "engagement",
+            "accordéon",
+            "chiffres",
+            "photo"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "maison-experts",
+        "cat": "about",
+        "title": "Grille d’experts et citation en carte",
+        "tags": [
+            "experts",
+            "portraits",
+            "citation",
+            "équipe"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "etape-onglets",
+        "cat": "process",
+        "title": "Commande, livraison et retours en onglets",
+        "tags": [
+            "étapes",
+            "onglets",
+            "livraison",
+            "retours"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "etape-suivi",
+        "cat": "process",
+        "title": "Suivi de commande : étapes et carte de suivi",
+        "tags": [
+            "suivi",
+            "commande",
+            "livraison",
+            "maquette"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "etape-questions",
+        "cat": "process",
+        "title": "Étapes, questions de livraison et carte contact",
+        "tags": [
+            "étapes",
+            "questions",
+            "livraison",
+            "contact"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "inscription-bento",
+        "cat": "newsletter",
+        "title": "Mosaïque : inscription, photo et engagements",
+        "tags": [
+            "newsletter",
+            "mosaïque",
+            "photo"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "inscription-apercu",
+        "cat": "newsletter",
+        "title": "Aperçu de la lettre et inscription",
+        "tags": [
+            "newsletter",
+            "aperçu",
+            "produits"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "inscription-produits",
+        "cat": "newsletter",
+        "title": "Inscription et nouveautés de la boutique",
+        "tags": [
+            "newsletter",
+            "produits",
+            "nouveautés"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "aide-onglets-contact",
+        "cat": "faq",
+        "title": "Questions en onglets et carte d’aide fixe",
+        "tags": [
+            "onglets",
+            "accordéon",
+            "contact"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "aide-centre-aide",
+        "cat": "faq",
+        "title": "Centre d’aide : thèmes, questions et contact",
+        "tags": [
+            "thèmes",
+            "accordéon",
+            "contact"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "aide-themes",
+        "cat": "faq",
+        "title": "Sommaire fixe et questions par thème",
+        "tags": [
+            "sommaire",
+            "thèmes",
+            "accordéon"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "joindre-onglets",
+        "cat": "contact",
+        "title": "Onglets : écrire, appeler ou venir en boutique",
+        "tags": [
+            "onglets",
+            "formulaire",
+            "boutique"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": true,
+        "tone": "light"
+    },
+    {
+        "id": "joindre-bento",
+        "cat": "contact",
+        "title": "Mosaïque : formulaire, téléphone et boutique",
+        "tags": [
+            "mosaïque",
+            "formulaire",
+            "boutique"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": true,
+        "tone": "light"
+    },
+    {
+        "id": "joindre-boutiques",
+        "cat": "contact",
+        "title": "Nos boutiques : liste d’adresses et plan",
+        "tags": [
+            "boutiques",
+            "adresses",
+            "plan"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "article-tailles-onglets",
+        "cat": "content",
+        "title": "Guide des tailles en onglets et conseils de mesure",
+        "tags": [
+            "tailles",
+            "onglets",
+            "tableau",
+            "guide"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "article-legal-sommaire",
+        "cat": "content",
+        "title": "Page légale lisible : l’essentiel et sommaire fixe",
+        "tags": [
+            "légal",
+            "retours",
+            "sommaire"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "article-comparatif",
+        "cat": "content",
+        "title": "Comparatif de gamme : trois modèles et tableau",
+        "tags": [
+            "comparatif",
+            "gamme",
+            "tableau",
+            "guide"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "carnet-une-grille",
+        "cat": "blog",
+        "title": "Article à la une et derniers articles",
+        "tags": [
+            "dynamique",
+            "à la une",
+            "articles"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "carnet-complet",
+        "cat": "blog",
+        "title": "Articles filtrables et encart newsletter fixe",
+        "tags": [
+            "dynamique",
+            "filtres",
+            "newsletter",
+            "articles"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "carnet-mosaique",
+        "cat": "blog",
+        "title": "Mosaïque d’articles : grande photo, photo et cartes",
+        "tags": [
+            "mosaïque",
+            "inspirations",
+            "articles"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "vitrine-plein-produits",
+        "cat": "hero",
+        "title": "Photo plein cadre et quatre nouveautés dessous",
+        "tags": [
+            "photo",
+            "plein cadre",
+            "produits",
+            "nouveautés"
+        ],
+        "level": "avance",
+        "dark": true,
+        "form": false,
+        "tone": "dark",
+        "header": "titre-plein-gauche"
+    },
+    {
+        "id": "vitrine-collection-sombre",
+        "cat": "hero",
+        "title": "Collection : grande photo, prix et pièces (sombre)",
+        "tags": [
+            "collection",
+            "photo",
+            "prix",
+            "sombre"
+        ],
+        "level": "avance",
+        "dark": true,
+        "form": false,
+        "tone": "dark",
+        "header": "titre-sombre"
+    },
+    {
+        "id": "ambiance-reperes",
+        "cat": "shop-ambiance",
+        "title": "Photo à repères et carte du look",
+        "tags": [
+            "shop the look",
+            "photo",
+            "repères"
+        ],
+        "level": "avance",
+        "dark": true,
+        "form": false,
+        "tone": "photo"
+    },
+    {
+        "id": "rayon-vedette-bande",
+        "cat": "shop-products",
+        "title": "Produit vedette et bande de trois avantages",
+        "tags": [
+            "produit vedette",
+            "avantages",
+            "réassurance"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "rayon-classement",
+        "cat": "shop-products",
+        "title": "Top 4 des ventes numéroté et grande photo",
+        "tags": [
+            "meilleures ventes",
+            "classement",
+            "photo"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "collection-mosaique",
+        "cat": "shop-collections",
+        "title": "Mosaïque de six collections et tuile d’invitation",
+        "tags": [
+            "collections",
+            "mosaïque",
+            "photos"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "offre-produit",
+        "cat": "shop-promo",
+        "title": "Nouveau produit : titre, photo détourée et offre de lancement",
+        "tags": [
+            "nouveauté",
+            "lancement",
+            "produit",
+            "panneau"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "galerie-editoriale",
+        "cat": "shop-looks",
+        "title": "Texte éditorial, grande photo et petite photo légendée",
+        "tags": [
+            "éditorial",
+            "photos",
+            "collection"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "entree-titre-deux-photos",
+        "cat": "hero",
+        "title": "Titre, clients satisfaits et deux photos à carte produit",
+        "tags": [
+            "photos",
+            "avis",
+            "produit",
+            "gris"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light",
+        "header": "titre-cote"
+    },
+    {
+        "id": "entree-gamme",
+        "cat": "hero",
+        "title": "Gamme : carte et photo, deux produits et quatre atouts",
+        "tags": [
+            "gamme",
+            "produits",
+            "atouts",
+            "gris"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light",
+        "header": "titre-panneaux"
+    },
+    {
+        "id": "comparatif-tableau",
+        "cat": "shop-benefits",
+        "title": "Tableau comparatif : votre marque en colonne sombre",
+        "tags": [
+            "comparatif",
+            "tableau",
+            "concurrents"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "comparatif-onglets",
+        "cat": "shop-benefits",
+        "title": "Onglets « Sans / Avec » : texte, points et photo",
+        "tags": [
+            "comparatif",
+            "onglets",
+            "avant après"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "temoin-experts",
+        "cat": "testimonials",
+        "title": "Mosaïque d’experts et de testeurs",
+        "tags": [
+            "avis",
+            "experts",
+            "mosaïque",
+            "photos"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    },
+    {
+        "id": "aide-photo-contact",
+        "cat": "faq",
+        "title": "Photo, questions et carte « Besoin d’aide ? »",
+        "tags": [
+            "accordéon",
+            "photo",
+            "contact"
+        ],
+        "level": "avance",
+        "dark": false,
+        "form": false,
+        "tone": "light"
+    }
+]

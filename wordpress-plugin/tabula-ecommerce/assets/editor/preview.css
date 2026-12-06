@@ -1,0 +1,21 @@
+/* Tabula — bouton de la bibliothèque dans la zone d'ajout (aperçu de l'éditeur) */
+
+.elementor-editor-active .elementor-add-section-area-button.e-tabula-button {
+	background-color: #121212;
+	color: #ffffff;
+	align-items: center;
+	justify-content: center;
+	padding: 0;
+}
+
+.elementor-editor-active .elementor-add-section-area-button.e-tabula-button:hover,
+.elementor-editor-active .elementor-add-section-area-button.e-tabula-button:focus {
+	background-color: #000000;
+	color: #d4f25a;
+}
+
+.elementor-editor-active .e-tabula-button svg {
+	display: block;
+	width: 18px;
+	height: 18px;
+}
