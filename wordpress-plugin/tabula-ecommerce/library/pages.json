@@ -1,0 +1,112 @@
+[
+    {
+        "id": "accueil-base",
+        "page": "accueil",
+        "set": "base",
+        "title": "Accueil",
+        "label": "Base",
+        "desc": "Boutique VVTL : vélos et accessoires classés par usage, sélection de produits, avis, garanties et conseils.",
+        "source": "accueil",
+        "blocks": [
+            "maison-presentation"
+        ],
+        "replace": {
+            "4": "maison-presentation"
+        }
+    },
+    {
+        "id": "a-propos-base",
+        "page": "a-propos",
+        "set": "base",
+        "title": "À propos",
+        "label": "Base",
+        "desc": "Présentation de VVTL, sélection des vélos, services proposés, avis et informations à compléter.",
+        "source": "a-propos",
+        "blocks": [
+            "maison-resultats"
+        ],
+        "replace": {
+            "3": "maison-resultats"
+        }
+    },
+    {
+        "id": "contact-base",
+        "page": "contact",
+        "set": "base",
+        "title": "Contact",
+        "label": "Base",
+        "desc": "Coordonnées et formulaire, questions fréquentes et offre de bienvenue.",
+        "source": "contact",
+        "blocks": []
+    },
+    {
+        "id": "livraison-base",
+        "page": "livraison",
+        "set": "base",
+        "title": "Livraison et retours",
+        "label": "Base",
+        "desc": "Délais, frais, retours en trois étapes et questions fréquentes.",
+        "source": "livraison",
+        "blocks": []
+    },
+    {
+        "id": "faq-base",
+        "page": "faq",
+        "set": "base",
+        "title": "Questions fréquentes",
+        "label": "Base",
+        "desc": "Questions d’avant achat et garanties.",
+        "source": "faq",
+        "blocks": []
+    },
+    {
+        "id": "cgv-base",
+        "page": "cgv",
+        "set": "base",
+        "title": "Conditions générales de vente",
+        "label": "Base",
+        "desc": "Modèle de conditions générales de vente à compléter.",
+        "source": "cgv",
+        "blocks": []
+    },
+    {
+        "id": "mentions-base",
+        "page": "mentions",
+        "set": "base",
+        "title": "Mentions légales",
+        "label": "Base",
+        "desc": "Modèle de mentions légales à compléter.",
+        "source": "mentions",
+        "blocks": []
+    },
+    {
+        "id": "confidentialite-base",
+        "page": "confidentialite",
+        "set": "base",
+        "title": "Politique de confidentialité",
+        "label": "Base",
+        "desc": "Modèle de politique de confidentialité à compléter.",
+        "source": "confidentialite",
+        "blocks": []
+    },
+    {
+        "id": "blog-base",
+        "page": "blog",
+        "set": "base",
+        "title": "Journal",
+        "label": "Base",
+        "desc": "Tous vos articles et newsletter.",
+        "source": "blog",
+        "blocks": []
+    },
+    {
+        "id": "erreur-base",
+        "page": "erreur",
+        "set": "base",
+        "title": "Page introuvable",
+        "label": "Base",
+        "desc": "Page affichée quand une adresse n’existe pas : message, retour à l’accueil et contact.",
+        "source": "erreur",
+        "blocks": []
+    }
+]
